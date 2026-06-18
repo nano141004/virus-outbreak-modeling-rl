@@ -1,0 +1,97 @@
+{
+  "config": {
+    "n_episodes": 50,
+    "max_steps": 104,
+    "seed_base": 20000,
+    "bootstrap_reps": 2000,
+    "bootstrap_seed": 12345,
+    "bootstrap_percentiles": [
+      2.5,
+      50.0,
+      97.5
+    ]
+  },
+  "policy_summary": {
+    "A2C": {
+      "n_episodes": 50,
+      "return_mean": 12.317679366006942,
+      "return_std": 17.64948969962564,
+      "effective_length_mean": 23.2,
+      "final_I_people_mean": 65.92,
+      "final_D_people_mean": 423.96,
+      "final_I_alive_pct_mean": 4.982774913617224e-06,
+      "peak_I_people_mean": 5294.92,
+      "peak_I_alive_pct_mean": 0.0004002223950966057,
+      "final_budget_mean": 0.36570000000000036,
+      "absorbing_episodes": 50,
+      "terminal_events": {
+        "eradication": 50
+      }
+    },
+    "DQN": {
+      "n_episodes": 50,
+      "return_mean": 2.2112261795728165,
+      "return_std": 17.18285651112008,
+      "effective_length_mean": 18.56,
+      "final_I_people_mean": 68.88,
+      "final_D_people_mean": 367.48,
+      "final_I_alive_pct_mean": 5.206493615106871e-06,
+      "peak_I_people_mean": 5294.92,
+      "peak_I_alive_pct_mean": 0.0004002223950966057,
+      "final_budget_mean": 0.30727999999999955,
+      "absorbing_episodes": 50,
+      "terminal_events": {
+        "eradication": 50
+      }
+    },
+    "PPO": {
+      "n_episodes": 50,
+      "return_mean": 34.552338878133426,
+      "return_std": 12.37188946981257,
+      "effective_length_mean": 18.78,
+      "final_I_people_mean": 70.7,
+      "final_D_people_mean": 368.26,
+      "final_I_alive_pct_mean": 5.34406418477359e-06,
+      "peak_I_people_mean": 5294.92,
+      "peak_I_alive_pct_mean": 0.0004002223950966057,
+      "final_budget_mean": 0.4464900000000003,
+      "absorbing_episodes": 50,
+      "terminal_events": {
+        "eradication": 50
+      }
+    },
+    "do_nothing": {
+      "n_episodes": 50,
+      "return_mean": -106583.20977130032,
+      "return_std": 552.7780347503243,
+      "effective_length_mean": 31.0,
+      "final_I_people_mean": 638243.44,
+      "final_D_people_mean": 138874.64,
+      "final_I_alive_pct_mean": 0.04875385810251843,
+      "peak_I_people_mean": 1251405.9,
+      "peak_I_alive_pct_mean": 0.09518749842543965,
+      "final_budget_mean": 1.0,
+      "absorbing_episodes": 50,
+      "terminal_events": {
+        "catastrophe": 50
+      }
+    },
+    "random": {
+      "n_episodes": 50,
+      "return_mean": -795.3954537952102,
+      "return_std": 330.21662019824254,
+      "effective_length_mean": 41.04,
+      "final_I_people_mean": 73.92,
+      "final_D_people_mean": 1358.2600000000002,
+      "final_I_alive_pct_mean": 5.58789893789054e-06,
+      "peak_I_people_mean": 7984.76,
+      "peak_I_alive_pct_mean": 0.000603556048711416,
+      "final_budget_mean": 0.04739999999999997,
+      "absorbing_episodes": 49,
+      "terminal_events": {
+        "": 1,
+        "eradication": 49
+      }
+    }
+  }
+}
